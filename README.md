@@ -65,12 +65,17 @@ tools/
 纯词频排序的前 55 词几乎全是 the/be/a/to/of 等虚词，编不出有内容的故事。
 智能重排（词频 x CEFR 难度 x 学术词汇 x 高级词汇）保证每篇 49-53 个实词。
 
-## 词表来源与许可
+## 许可
+
+本仓库原创部分（故事文本、工具脚本、切分方案）采用 **[MIT 许可](LICENSE)**。
+
+### 词表来源
 
 词表来自 [exam-data/NETEMVocabulary](https://github.com/exam-data/NETEMVocabulary)，
 依 **CC BY-NC-SA 4.0** 许可使用。详见 [NOTICE.md](NOTICE.md)。
 
 - 词表不随本仓库分发，用 `tools/fetch_wordlist.py` 下载
+- 故事中的词义标注取自该词表
 - 每篇 55 词的切分、故事文本、熟词僻义加餐为本项目原创
 - 本项目不含任何考研真题原文
 
