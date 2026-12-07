@@ -1,0 +1,22 @@
+# 词表（第三方数据，CC BY-NC-SA 4.0，不随仓库分发）
+# 用 python3 tools/fetch_wordlist.py 下载
+data/netem_reranked.json
+data/netem_full_list.json
+data/catalog.json
+
+# 生成的每篇词表（由 build_plan.py 从词表派生）
+data/plan_100.json
+
+# 构建产物（可重建）
+build/
+28考研英语词汇故事/
+4天六级高频词汇故事/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
