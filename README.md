@@ -69,6 +69,8 @@ tools/
 
 本仓库原创部分（故事文本、工具脚本、切分方案）采用 **[MIT 许可](LICENSE)**。
 
+使用前请阅读 **[免责声明](DISCLAIMER.md)**（许可边界、内容准确性、责任限制）。
+
 ### 词表来源
 
 词表来自 [exam-data/NETEMVocabulary](https://github.com/exam-data/NETEMVocabulary)，
